@@ -1,0 +1,46 @@
+# 🎯 MEUS LINKS DE AFILIADO — preencha quando for aprovado (2 min)
+
+> Quando cada programa aprovar, cole seu link de afiliado aqui embaixo.
+> Depois é só me mandar este arquivo (ou colar no chat) que eu aplico
+> tudo no app automaticamente. Você não mexe em mais nada.
+
+## COMO PREENCHER (simples):
+# 1. No site do programa, copie QUALQUER link de afiliado de um produto
+# 2. Cole ao lado da loja certa, trocando o "?" pelo link
+# 3. Se uma loja ainda não aprovou, deixe em branco — sem problema
+
+amazon = https://www.amazon.com.br/?tag=32320466-20   # ✅ APLICADO! tag da Leona
+shopee = https://shopee.com.br/?utm_medium=affiliates&utm_source=an_18344710175&mmp_pid=an_18344710175   # ✅ APLICADO! conta an_18344710175
+netshoes = 
+centauro = 
+renner = 
+shein = 
+mercadolivre = https://www.mercadolivre.com.br/p/EXEMPLO?matt_tool=SEU-CODIGO
+magalu = 
+aliexpress = 
+iherb = 
+lomadee = https://www.lomadee.com/aw/SEU-CODIGO
+awin = 
+decolar = 
+booking = 
+localiza = 
+azul = 
+getyourguide = 
+segurspromo = 
+outro = 
+
+## LEMBRETE:
+# - Amazon: link termina com ?tag=seuuser-20
+# - Shopee: link tem aff_trace_key=...
+# - Awin: o link gerado no painel (Link Builder) já tem tudo pronto
+# - Se tiver link de loja que não está na lista, cola no "outro"
+#   e escreve o nome da loja, ex.: outro = https://loja.com/?af=CODIGO  (loja=Kabum)
+
+
+## CUPONS QUE EU CRIEI (vinculados à minha conta)
+# Cada cupom que você criar no programa da loja fica aqui.
+# Quem usar o cupom = comissão cai na SUA conta. 
+# Um cupom por influencer = você sabe quem trouxe o quê.
+
+shopee_cupom = CHC-GAC-BTN   # ✅ minha conta Shopee (an_18344710175)
+shopee_cupom_para_influencer = (criar um separado por influencer, ex.: LEO10)

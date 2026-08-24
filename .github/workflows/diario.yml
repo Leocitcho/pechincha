@@ -1,0 +1,49 @@
+name: Pechincha Diario
+
+# ═══════════════════════════════════════════════════════════
+#  RODA NA NUVEM (GitHub Actions) - SEM PRECISAR DO SEU PC
+#  Todo dia às 06:00 e 18:00 (horário de SP) ele:
+#    1) Gera 3 vídeos novos de achadinhos
+#    2) Posta no seu canal do Telegram
+#    3) Guarda os vídeos prontos para você baixar no celular
+# ═══════════════════════════════════════════════════════════
+on:
+  schedule:
+    - cron: "0 9 * * *"   # 09:00 UTC = 06:00 em São Paulo
+    - cron: "0 21 * * *"  # 21:00 UTC = 18:00 em São Paulo
+  workflow_dispatch:      # permite rodar manualmente (botão "Run workflow")
+
+jobs:
+  gerar-conteudo:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Baixar o codigo do projeto
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar bibliotecas de video
+        run: |
+          pip install --quiet Pillow imageio imageio-ffmpeg numpy
+
+      - name: Gerar 3 videos de achadinhos
+        run: python scripts/gerar_agora.py
+
+      - name: Postar no Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+        run: python scripts/postar_telegram.py --pasta videos
+
+      - name: Guardar os videos prontos (baixe no celular)
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-do-dia
+          path: videos/*.mp4
+          retention-days: 7   # fica disponivel por 7 dias para baixar

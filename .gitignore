@@ -1,0 +1,44 @@
+# Variaveis de ambiente - NUNCA sobe para o GitHub
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Build
+.next/
+out/
+build/
+
+# Android / iOS / APK
+android/
+ios/
+.gradle/
+*.apk
+*.aab
+*.ipa
+*.keystore
+
+# Logs
+*.log
+scraper.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Temporarios
+caminhos.txt
+videos/
+PARA-SUBIR-GITHUB/
+tsconfig.tsbuildinfo

@@ -1,0 +1,5 @@
+# Bibliotecas necessárias para gerar os vídeos (usado na nuvem e no PC)
+Pillow
+imageio
+imageio-ffmpeg
+numpy
